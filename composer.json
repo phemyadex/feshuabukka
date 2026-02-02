@@ -1,0 +1,6 @@
+{
+    "name": "feshuabukka/project",
+    "require": {
+        "phpmailer/phpmailer": "6.8"
+    }
+}

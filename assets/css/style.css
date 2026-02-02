@@ -1,0 +1,17 @@
+body {
+    background-image: url('https://feshuabukka.com/feshuabukka/images/Feshuabukka.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Light overlay */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.75); /* light overlay */
+    z-index: -1;
+}

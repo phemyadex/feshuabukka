@@ -1,0 +1,7 @@
+[25-Jan-2026 19:49:56 UTC] PHP Warning:  include(views/templates/header.php): Failed to open stream: No such file or directory in /home/feshuabu/public_html/feshuabukka/views/cart/index.php on line 6
+[25-Jan-2026 19:49:56 UTC] PHP Warning:  include(views/templates/header.php): Failed to open stream: No such file or directory in /home/feshuabu/public_html/feshuabukka/views/cart/index.php on line 6
+[25-Jan-2026 19:49:56 UTC] PHP Warning:  include(): Failed opening 'views/templates/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/feshuabu/public_html/feshuabukka/views/cart/index.php on line 6
+[25-Jan-2026 19:49:56 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/cart/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/cart/index.php on line 18

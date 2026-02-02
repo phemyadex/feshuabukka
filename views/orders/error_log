@@ -1,0 +1,4 @@
+[27-Jan-2026 04:00:11 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_PATH" in /home/feshuabu/public_html/feshuabukka/views/orders/view_order.php:1
+Stack trace:
+#0 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/orders/view_order.php on line 1

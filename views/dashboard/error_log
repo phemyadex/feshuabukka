@@ -1,0 +1,4 @@
+[25-Jan-2026 19:03:01 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_PATH" in /home/feshuabu/public_html/feshuabukka/views/dashboard/index.php:1
+Stack trace:
+#0 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/dashboard/index.php on line 1

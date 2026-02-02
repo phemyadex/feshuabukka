@@ -1,0 +1,56 @@
+[25-Jan-2026 23:09:51 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/templates/header.php:153
+Stack trace:
+#0 /home/feshuabu/public_html/feshuabukka/views/admin/users.php(1): include()
+#1 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/templates/header.php on line 153
+[25-Jan-2026 23:25:41 UTC] PHP Warning:  include(views/templates/header.php): Failed to open stream: No such file or directory in /home/feshuabu/public_html/feshuabukka/views/admin/foods.php on line 1
+[25-Jan-2026 23:25:41 UTC] PHP Warning:  include(views/templates/header.php): Failed to open stream: No such file or directory in /home/feshuabu/public_html/feshuabukka/views/admin/foods.php on line 1
+[25-Jan-2026 23:25:41 UTC] PHP Warning:  include(): Failed opening 'views/templates/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/feshuabu/public_html/feshuabukka/views/admin/foods.php on line 1
+[25-Jan-2026 23:25:41 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/admin/foods.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/admin/foods.php on line 53
+[25-Jan-2026 23:41:46 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/templates/header.php:153
+Stack trace:
+#0 /home/feshuabu/public_html/feshuabukka/views/admin/edit_user.php(1): include()
+#1 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/templates/header.php on line 153
+[25-Jan-2026 23:57:20 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/templates/header.php:153
+Stack trace:
+#0 /home/feshuabu/public_html/feshuabukka/views/admin/edit_food.php(1): include()
+#1 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/templates/header.php on line 153
+[26-Jan-2026 00:15:01 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/templates/header.php:153
+Stack trace:
+#0 /home/feshuabu/public_html/feshuabukka/views/admin/view_order.php(1): include()
+#1 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/templates/header.php on line 153
+[26-Jan-2026 00:32:30 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/templates/header.php:153
+Stack trace:
+#0 /home/feshuabu/public_html/feshuabukka/views/admin/orders.php(1): include()
+#1 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/templates/header.php on line 153
+[26-Jan-2026 00:47:23 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/templates/header.php:153
+Stack trace:
+#0 /home/feshuabu/public_html/feshuabukka/views/admin/edit_category.php(1): include()
+#1 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/templates/header.php on line 153
+[26-Jan-2026 01:16:47 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/templates/header.php:153
+Stack trace:
+#0 /home/feshuabu/public_html/feshuabukka/views/admin/add_user.php(1): include()
+#1 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/templates/header.php on line 153
+[26-Jan-2026 01:24:46 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/templates/header.php:153
+Stack trace:
+#0 /home/feshuabu/public_html/feshuabukka/views/admin/add_category.php(1): include()
+#1 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/templates/header.php on line 153
+[26-Jan-2026 02:22:53 UTC] PHP Warning:  include(views/templates/header.php): Failed to open stream: No such file or directory in /home/feshuabu/public_html/feshuabukka/views/admin/categories.php on line 1
+[26-Jan-2026 02:22:53 UTC] PHP Warning:  include(views/templates/header.php): Failed to open stream: No such file or directory in /home/feshuabu/public_html/feshuabukka/views/admin/categories.php on line 1
+[26-Jan-2026 02:22:53 UTC] PHP Warning:  include(): Failed opening 'views/templates/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/feshuabu/public_html/feshuabukka/views/admin/categories.php on line 1
+[26-Jan-2026 02:22:53 UTC] PHP Warning:  Undefined variable $categories in /home/feshuabu/public_html/feshuabukka/views/admin/categories.php on line 20
+[26-Jan-2026 02:22:53 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/feshuabu/public_html/feshuabukka/views/admin/categories.php on line 20
+[26-Jan-2026 02:22:53 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/feshuabu/public_html/feshuabukka/views/admin/categories.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/feshuabu/public_html/feshuabukka/views/admin/categories.php on line 45

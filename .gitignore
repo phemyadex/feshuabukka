@@ -1,0 +1,6 @@
+/vendor/
+/node_modules/
+/.env
+/wamp64/
+/feshuabukka.sql
+/otp_log.txt
