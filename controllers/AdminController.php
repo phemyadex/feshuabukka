@@ -315,7 +315,19 @@ class AdminController {
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $name = trim($_POST['name']);
             $email = trim($_POST['email']);
-            $phone = trim($_POST['phone']);
+            //$phone = trim($_POST['phone']);
+
+
+            $phone = $sms->normalizePhone(trim($_POST['phone']));
+
+            if (!$ $phone) {
+                $_SESSION['error'] = "Invalid phone number format";
+                redirect('index.php?page=register');
+                exit;
+            }
+
+
+
             $password = $_POST['password'];
             $role = isset($_POST['role']) ? $_POST['role']: 'customer';
             $is_email_verified = 1;
@@ -388,7 +400,16 @@ class AdminController {
 
             $name  = trim($_POST['name']);
             $email = trim($_POST['email']);
-            $phone = trim($_POST['phone']);
+           // $phone = trim($_POST['phone']);
+
+            $phone = $sms->normalizePhone(trim($_POST['phone']));
+
+            if (!$ $phone) {
+                $_SESSION['error'] = "Invalid phone number format";
+                redirect('index.php?page=register');
+                exit;
+            }
+
             $role  = $_POST['role'] ?? 'customer';
 
             if ($name === '' || $email === '' || $phone === '') {
@@ -403,8 +424,8 @@ class AdminController {
                 $email,
                 $phone,
                 $role,
-                1, // is_email_verified
-                1  // otp_verified
+                $is_email_verified,
+                $otp_verified
             );
 
             if ($updated) {

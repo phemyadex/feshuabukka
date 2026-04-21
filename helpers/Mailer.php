@@ -22,8 +22,10 @@ if (!defined('MAIL_HOST')) {
         $mail->SMTPAuth   = true;
         $mail->Username   = MAIL_USERNAME;
         $mail->Password   = MAIL_PASSWORD;
-        $mail->SMTPSecure = 'tls';
-        $mail->Port       = MAIL_PORT;
+        // $mail->SMTPSecure = 'tls';
+        // $mail->Port       = MAIL_PORT;
+        $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
+        $mail->Port       = 465;
 
         $mail->setFrom(MAIL_FROM_EMAIL, MAIL_FROM_NAME);
         $mail->addAddress($toEmail, $toName);

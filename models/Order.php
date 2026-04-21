@@ -50,6 +50,34 @@ private $db;
         return $stmt->insert_id;
     }
 
+    //  public function create(array $data): int|false
+    // {
+    //     $stmt = $this->mysqli->prepare("
+    //         INSERT INTO orders
+    //         (user_id, total, status, payment_status, payment_ref,
+    //          ordered_by, delivery_address, guest_email, guest_phone)
+    //         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+    //     ");
+
+    //     $stmt->bind_param(
+    //         "idsssssss",
+    //         $data['user_id'],
+    //         $data['total'],
+    //         $data['status'],
+    //         $data['payment_status'],
+    //         $data['payment_ref'],
+    //         $data['ordered_by'],
+    //         $data['delivery_address'],
+    //         $data['guest_email'],
+    //         $data['guest_phone']
+    //     );
+
+    //     if (!$stmt->execute()) {
+    //         return false;
+    //     }
+
+    //     return $stmt->insert_id;
+    // }
     
     public function getByUser($user_id) {
         $stmt = $this->mysqli->prepare(

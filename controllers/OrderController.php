@@ -19,7 +19,131 @@ class OrderController {
     }
 
     
- 
+//    public function checkout()
+//     {
+//         // Validate cart
+//         if (empty($_SESSION['cart'])) {
+//             $_SESSION['error'] = "Your cart is empty";
+//             redirect('index.php?page=cart');
+//             exit;
+//         }
+    
+//         $cartItems = $_SESSION['cart'];
+//         $isGuest   = !isset($_SESSION['user_id']);
+    
+//         $orderModel     = new Order($this->mysqli);
+//         $orderItemModel = new OrderItem($this->mysqli);
+//         $userModel      = new User($this->mysqli);
+    
+//         $userId = null;
+//         $user   = null;
+    
+//         /**
+//          * ============================
+//          * AUTHENTICATED USER
+//          * ============================
+//          */
+//         if (!$isGuest) {
+//             $userId = $_SESSION['user_id'];
+//             $user   = $userModel->getById($userId);
+    
+//             if (!$user) {
+//                 $_SESSION['error'] = "User not found";
+//                 redirect('index.php?page=cart');
+//                 exit;
+//             }
+//         }
+    
+//         /**
+//          * ============================
+//          * GUEST USER
+//          * ============================
+//          */
+//         if ($isGuest) {
+//             if (empty($_SESSION['guest_checkout'])) {
+//                 // Redirect guest to info form
+//                 redirect('index.php?page=guest_checkout');
+//                 exit;
+//             }
+    
+//             $guest = $_SESSION['guest_checkout'];
+    
+//             if (empty($guest['name']) || empty($guest['email']) || empty($guest['phone'])) {
+//                 $_SESSION['error'] = "Guest details incomplete";
+//                 redirect('index.php?page=guest_checkout');
+//                 exit;
+//             }
+//         }
+    
+//         /**
+//          * ============================
+//          * CALCULATE TOTAL
+//          * ============================
+//          */
+//         $total = 0;
+//         foreach ($cartItems as $item) {
+//             $total += $item['price'] * $item['quantity'];
+//         }
+    
+//         // Generate payment reference
+//         $paymentRef = 'FSB_' . uniqid();
+    
+//         /**
+//          * ============================
+//          * CREATE ORDER
+//          * ============================
+//          */
+//         $orderData = [
+//             'user_id'          => $userId, // null for guest
+//             'total'            => $total,
+//             'status'           => 'pending',
+//             'payment_status'   => 'unpaid',
+//             'payment_ref'      => $paymentRef,
+//             'ordered_by'       => $isGuest ? $guest['name'] : $user['name'],
+//             'guest_email'      => $isGuest ? $guest['email'] : null,
+//             'guest_phone'      => $isGuest ? $guest['phone'] : null,
+//             'delivery_address' => $isGuest
+//                                     ? ($guest['address'] ?? 'N/A')
+//                                     : ($user['address'] ?? 'N/A'),
+//         ];
+    
+//         $orderId = $orderModel->create($orderData);
+    
+//         if (!$orderId) {
+//             $_SESSION['error'] = "Unable to place order";
+//             redirect('index.php?page=cart');
+//             exit;
+//         }
+    
+//         /**
+//          * ============================
+//          * SAVE ORDER ITEMS
+//          * ============================
+//          */
+//         foreach ($cartItems as $item) {
+//             $orderItemModel->add(
+//                 $orderId,
+//                 $item['id'],
+//                 $item['quantity'],
+//                 $item['price']
+//             );
+//         }
+    
+//         /**
+//          * ============================
+//          * PAYSTACK SESSION
+//          * ============================
+//          */
+//         $_SESSION['paystack'] = [
+//             'order_id'  => $orderId,
+//             'reference' => $paymentRef,
+//             'amount'    => $total * 100,
+//             'email'     => $isGuest ? $guest['email'] : $user['email']
+//         ];
+    
+//         redirect('index.php?page=checkout_payment');
+//     }
+
 
     public function checkout()
     {

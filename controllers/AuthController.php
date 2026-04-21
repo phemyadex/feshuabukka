@@ -55,25 +55,50 @@ class AuthController {
                 die("SQL Prepare Failed: " . $mysqli->error);
             }
 
+            $sms = new SMS();
+            $normalizedPhone = $sms->normalizePhone($phone);
+
+            if (!$normalizedPhone) {
+                $_SESSION['error'] = "Invalid phone number format";
+                redirect('index.php?page=register');
+                exit;
+            }
+
+
             $stmt->bind_param(
                 "sssssss",
                 $name,
                 $email,
                 $password,
                 $role,
-                $phone,
+                //$phone,
+                $normalizedPhone,
                 $token,
                 $otp
             );
 
             if ($stmt->execute()) {
                 // Send email verification
-                sendVerificationEmail($email, $name, $token);
+                //sendVerificationEmail($email, $name, $token);
+                $emailSent = sendVerificationEmail($email, $name, $token);
+
+                if (!$emailSent) {
+                    error_log("Email failed to send to $email");
+                }
 
                 // Send SMS OTP
                 
-               $sms = new SMS();
-               $sms->sendOTP($phone, $otp);
+               //$sms = new SMS();
+                // $sms = new SMS();
+                // $normalizedPhone = $sms->normalizePhone($phone);                
+
+               //$sms->sendOTP($phone, $otp);
+               
+                if (!$sms->sendOTP($normalizedPhone, $otp)) {
+                    $_SESSION['error'] = "OTP could not be sent. Please try again.";
+                    redirect('index.php?page=register');
+                    exit;
+                }
 
                 $_SESSION['success'] = "Account created! Verify email & phone.";
                 redirect('index.php?page=verify_email');
